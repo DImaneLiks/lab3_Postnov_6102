@@ -1,0 +1,14 @@
+/Users/dmitrijpostnov/Documents/git/bin/Debug/net10.0/git
+/Users/dmitrijpostnov/Documents/git/bin/Debug/net10.0/git.deps.json
+/Users/dmitrijpostnov/Documents/git/bin/Debug/net10.0/git.runtimeconfig.json
+/Users/dmitrijpostnov/Documents/git/bin/Debug/net10.0/git.dll
+/Users/dmitrijpostnov/Documents/git/bin/Debug/net10.0/git.pdb
+/Users/dmitrijpostnov/Documents/git/obj/Debug/net10.0/git.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dmitrijpostnov/Documents/git/obj/Debug/net10.0/git.AssemblyInfoInputs.cache
+/Users/dmitrijpostnov/Documents/git/obj/Debug/net10.0/git.AssemblyInfo.cs
+/Users/dmitrijpostnov/Documents/git/obj/Debug/net10.0/git.csproj.CoreCompileInputs.cache
+/Users/dmitrijpostnov/Documents/git/obj/Debug/net10.0/git.dll
+/Users/dmitrijpostnov/Documents/git/obj/Debug/net10.0/refint/git.dll
+/Users/dmitrijpostnov/Documents/git/obj/Debug/net10.0/git.pdb
+/Users/dmitrijpostnov/Documents/git/obj/Debug/net10.0/git.genruntimeconfig.cache
+/Users/dmitrijpostnov/Documents/git/obj/Debug/net10.0/ref/git.dll
