@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/dmitrijpostnov/Documents/git/git.csproj": {}
+    "/Users/dmitrijpostnov/Documents/GitHub/lab3/git1/git.csproj": {}
   },
   "projects": {
-    "/Users/dmitrijpostnov/Documents/git/git.csproj": {
+    "/Users/dmitrijpostnov/Documents/GitHub/lab3/git1/git.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/dmitrijpostnov/Documents/git/git.csproj",
+        "projectUniqueName": "/Users/dmitrijpostnov/Documents/GitHub/lab3/git1/git.csproj",
         "projectName": "git",
-        "projectPath": "/Users/dmitrijpostnov/Documents/git/git.csproj",
+        "projectPath": "/Users/dmitrijpostnov/Documents/GitHub/lab3/git1/git.csproj",
         "packagesPath": "/Users/dmitrijpostnov/.nuget/packages/",
-        "outputPath": "/Users/dmitrijpostnov/Documents/git/obj/",
+        "outputPath": "/Users/dmitrijpostnov/Documents/GitHub/lab3/git1/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/dmitrijpostnov/.nuget/NuGet/NuGet.Config"
